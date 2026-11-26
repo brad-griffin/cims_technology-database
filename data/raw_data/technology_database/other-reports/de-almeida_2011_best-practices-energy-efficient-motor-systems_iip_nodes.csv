@@ -1,0 +1,5 @@
+process,technology,sector,end-use,process-step,service-unit
+"Conventional pumping system: standard motor, coupling, pump, throttle valve, piping (Figure 4)",pump_electricity_conventional,all-industry,machine-drive,pumps,GJ
+"Efficiency-optimized pumping system: variable speed drive, high-efficiency motor, high-efficiency pump, improved piping (Figure 4)",pump_electricity_optimized,all-industry,machine-drive,pumps,GJ
+"Conventional pumping system, per GJ of useful system output (Figure 4; S194)",pump_system-conventional,all-industry,machine-drive,pumps,GJ
+"Efficiency-optimized pumping system, per GJ of useful system output (Figure 4; S194)",pump_system-optimized,all-industry,machine-drive,pumps,GJ

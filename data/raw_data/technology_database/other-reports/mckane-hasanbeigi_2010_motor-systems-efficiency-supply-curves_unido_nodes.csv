@@ -15,3 +15,29 @@ process,technology,sector,end-use,process-step,service-unit
 "Fan systems, MEDIUM-efficiency base case (US, Canada, EU) (Tables 5, 6, 9)",fan_optimization,all-industry,machine-drive,fans-and-blowers,GJ
 "Fan systems, MEDIUM-efficiency base case (US, Canada, EU) (Tables 5, 6, 9)",fan_electricity_airflow-correction,all-industry,machine-drive,fans-and-blowers,GJ
 "Fan systems, MEDIUM-efficiency base case (US, Canada, EU) (Tables 5, 6, 9)",motor_electricity_efficient-replacement,all-industry,machine-drive,fans-and-blowers,GJ
+"Pumping systems, measure: variable speed drive in place of throttling or bypass (1.4.1), per GJ of useful system output (S194)",pump_system-variable-speed-drive,all-industry,machine-drive,pumps,GJ
+"Pumping systems, measure: trim or change the impeller (1.3.1), per GJ of useful system output (S194)",pump_system-impeller-trim,all-industry,machine-drive,pumps,GJ
+"Pumping systems, measure: replace with a more efficient pump (1.5), per GJ of useful system output (S194)",pump_system-efficient-pump,all-industry,machine-drive,pumps,GJ
+"Compressed air systems, measure: system management (leaks, controls, and maintenance), per GJ of useful system output (S194)",compressor_air-system-leaks-and-controls,all-industry,machine-drive,compressed-air,GJ
+"Compressed air systems, measure: sequence the compressors, per GJ of useful system output (S194)",compressor_air-system-sequencer,all-industry,machine-drive,compressed-air,GJ
+"Compressed air systems, measure: reduce and optimize the system pressure, per GJ of useful system output (S194)",compressor_air-system-pressure,all-industry,machine-drive,compressed-air,GJ
+"Compressed air systems, measure: variable speed trim compressor, per GJ of useful system output (S194)",compressor_air-system-variable-speed-trim,all-industry,machine-drive,compressed-air,GJ
+"Compressed air systems, measure: right-size the compressors, per GJ of useful system output (S194)",compressor_air-system-right-sizing,all-industry,machine-drive,compressed-air,GJ
+"Fan systems, measure: variable speed drive in place of dampers or vanes, per GJ of useful system output (S194)",fan_system-variable-speed-drive,all-industry,machine-drive,fans-and-blowers,GJ
+"Fan systems, measure: fan system optimization, per GJ of useful system output (S194)",fan_system-optimization,all-industry,machine-drive,fans-and-blowers,GJ
+"Fan systems, measure: correct the airflow, per GJ of useful system output (S194)",fan_system-airflow-correction,all-industry,machine-drive,fans-and-blowers,GJ
+"Pumping systems, LOW-efficiency base case (Table 5), per GJ of useful system output (S194)",pump_system-low-base,all-industry,machine-drive,pumps,GJ
+"Pumping systems, MEDIUM-efficiency base case, the Canadian base case (Tables 5-6), per GJ of useful system output (S194)",pump_system-medium-base,all-industry,machine-drive,pumps,GJ
+"Pumping systems, HIGH-efficiency base case (Table 5), per GJ of useful system output (S194)",pump_system-high-base,all-industry,machine-drive,pumps,GJ
+"Pumping systems, Canada, cost-effective measures together (Table 60), per GJ of useful system output (S194)",pump_system-canada-cost-effective,all-industry,machine-drive,pumps,GJ
+"Pumping systems, Canada, technical potential (Table 60), per GJ of useful system output (S194)",pump_system-canada-technical,all-industry,machine-drive,pumps,GJ
+"Fan systems, LOW-efficiency base case (Table 5), per GJ of useful system output (S194)",fan_system-low-base,all-industry,machine-drive,fans-and-blowers,GJ
+"Fan systems, MEDIUM-efficiency base case, the Canadian base case (Tables 5-6), per GJ of useful system output (S194)",fan_system-medium-base,all-industry,machine-drive,fans-and-blowers,GJ
+"Fan systems, HIGH-efficiency base case (Table 5), per GJ of useful system output (S194)",fan_system-high-base,all-industry,machine-drive,fans-and-blowers,GJ
+"Fan systems, Canada, cost-effective measures together (Table 60), per GJ of useful system output (S194)",fan_system-canada-cost-effective,all-industry,machine-drive,fans-and-blowers,GJ
+"Fan systems, Canada, technical potential (Table 60), per GJ of useful system output (S194)",fan_system-canada-technical,all-industry,machine-drive,fans-and-blowers,GJ
+"Compressed air systems, LOW-efficiency base case (Table 5), per GJ of useful system output (S194)",compressor_air-system-low-base,all-industry,machine-drive,compressed-air,GJ
+"Compressed air systems, MEDIUM-efficiency base case, the Canadian base case (Tables 5-6), per GJ of useful system output (S194)",compressor_air-system-medium-base,all-industry,machine-drive,compressed-air,GJ
+"Compressed air systems, HIGH-efficiency base case (Table 5), per GJ of useful system output (S194)",compressor_air-system-high-base,all-industry,machine-drive,compressed-air,GJ
+"Compressed air systems, Canada, cost-effective measures together (Table 60), per GJ of useful system output (S194)",compressor_air-system-canada-cost-effective,all-industry,machine-drive,compressed-air,GJ
+"Compressed air systems, Canada, technical potential (Table 60), per GJ of useful system output (S194)",compressor_air-system-canada-technical,all-industry,machine-drive,compressed-air,GJ

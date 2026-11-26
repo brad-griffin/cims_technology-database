@@ -100,3 +100,6 @@ process,technology,sector,end-use,process-step,service-unit
 "Ornamental stone (Table 2.17.1), 2000",cutter_ornamental-stone,other-industry,machine-drive,stone cutting,t
 "Sulphuric acid from sulphur (Table 2.18.2), 2000",reactor_sulphuric-acid,chemicals,material-conversion,sulphuric acid,t
 "Titanium dioxide, chlorate (chloride) process (Table 2.19.1), 2000",reactor_titanium-dioxide-chloride,chemicals,material-conversion,titanium dioxide,t
+"Blast furnace slag drying, per t slag (Tables 2.3.9 and 2.3.3), 2000",grinding-mill_slag,cement,material-preparation,slag grinding,t
+"Blast furnace slag drying, per t slag (Tables 2.3.9 and 2.3.3), 2020",grinding-mill_slag,cement,material-preparation,slag grinding,t
+"Blast furnace slag drying, per t slag (Tables 2.3.9 and 2.3.3), 2050",grinding-mill_slag,cement,material-preparation,slag grinding,t
