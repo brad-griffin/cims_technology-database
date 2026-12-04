@@ -1,0 +1,4 @@
+﻿process,technology,item,value,unit,reference,note
+"Montney gas plants, cradle-to-gate (Sect. 5.1)",Montney gas production and processing,GHG intensity,4.04,g CO2e/MJ,p.32,monthly 3.72-4.51; individual pathways 1.72-9.84; sensitivity 2.95-4.88; fuel gas combustion is the largest source
+Drilling and completion (Table 2),Montney wells,GHG intensity,0.22-0.29,g CO2e/MJ,"p.27, Table 2",0.36 if all flowback were flared; 1.6 if all vented (not allowed in Alberta)
+Fugitive emissions (Sect. 4.2.6),Montney facilities,note,2018 Clearstone factors likely overestimate post-2020 fugitives,,p.33,new leak detection and repair requirements from 2020

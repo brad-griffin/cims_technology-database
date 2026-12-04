@@ -1,0 +1,9 @@
+﻿process,technology,item,value,unit,reference,note
+"Conventional mine/mill, 8 operations, 2000-2001 (Figure 5)",potash conventional mine/mill,total energy,364,kWh/t product,"p.9, Figure 5 table","high 483, low 255; product is muriate of potash (KCl)"
+"Conventional mining, underground electricity (Figure 6)",potash conventional mine/mill,underground electricity,41,kWh/t product,p.10,"high 60, low 33; mining machines, hoisting, conveying, ventilation, pumping"
+"Conventional mining, underground natural gas (Figure 7)",potash conventional mine/mill,underground natural gas,18,kWh/t product,p.10,"high 38, low 4; mine air heating"
+"Conventional milling, surface electricity (Figure 8)",potash conventional mine/mill,surface electricity,80,kWh/t product,p.11,"high 120, low 55"
+"Conventional milling, surface natural gas (Figure 9)",potash conventional mine/mill,surface natural gas,227,kWh/t product,p.11,"high 323, low 142; building heating, steam generation and product drying"
+Conventional mine/mill totals (Figures 10-11),potash conventional mine/mill,total natural gas; total electricity,242; 120,kWh/t product,p.12,gas high 360 low 160; electricity high 155 low 92
+"Average energy by process, 2000-2001 (Figure 1)",potash solution and thermal-leach,average energy,1310,kWh/t product,"p.7, Figure 1 (read from the chart)","3 operations (Belle Plaine and Patience Lake solution mines, Cory thermal leach); industry average about 620, conventional about 364"
+"Energy by type, 2001 (Figure 2)",potash industry,energy shares,"77% natural gas, 20% electricity, 3% other",,"p.7, Figure 2",
